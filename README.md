@@ -62,3 +62,4 @@ Adopt a preset habit from day one. Save a template with your inputs, multiview a
 Vmix HD 27 is a product of StudioCoast Pty Ltd. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature names and behavior belong to their respective owners.
 
 <!-- m:180b01d55b -->
+
